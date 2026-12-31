@@ -86,4 +86,8 @@ function draw(){c.width=innerWidth;c.height=innerHeight;g.fillStyle='#f5ead688';
  g.font='22px serif';g.fillStyle='#ff6b8b';P.forEach(p=>{p[1]+=p[2];g.fillText('♥',p[0],p[1])});P=P.filter(p=>p[1]<c.height+30);
  requestAnimationFrame(draw)}
 draw();
-</script></body></html>
+</script>
+<audio id="song" src="vidssave.com Adam - Bedounak (Official Music Video) _ آدم - بدونك 128KBPS.mp3" loop></audio>
+<script>document.addEventListener('click',()=>song.play(),{once:true})</script>
+</body>
+</html>
